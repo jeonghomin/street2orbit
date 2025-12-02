@@ -1,8 +1,12 @@
 # From Street to Orbit: Training-Free Cross-View Retrieval via Location Semantics and LLM Guidance
 
-A training-free cross-view image retrieval system that leverages pretrained vision encoders and large language models (LLMs) for street-to-satellite image matching.
+[![arXiv](https://img.shields.io/badge/arXiv-2511.09820-b31b1b.svg)](https://arxiv.org/abs/2511.09820)
 
-## Overview
+[![Paper](https://img.shields.io/badge/Paper-WACV%202026-blue)](https://jeonghomin.github.io/street2orbit.github.io/)
+
+Official implementation of **"From Street to Orbit: Training-Free Cross-View Retrieval via Location Semantics and LLM Guidance"** (WACV 2026).
+
+## 📋 Overview
 
 This system extracts location information from street view images using:
 - **Image Search**: Google Image Search and Google Lens for finding related information
@@ -124,7 +128,7 @@ If you use this code in your research, please cite:
 ```bibtex
 @misc{street2orbit2025,
   title={From Street to Orbit: Training-Free Cross-View Retrieval via Location Semantics and LLM Guidance},
-  author={Your Name},
+  author={Min, Jeongho and Kim, Dongyoung and Lee, Jaehyup},
   year={2025},
   howpublished={\url{https://github.com/yourusername/selenium}}
 }
