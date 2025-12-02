@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Results
+results/
+*.png
+*.jpg
+*.jpeg
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# API Keys (if stored separately)
+.env
+*.key
+
+# Chrome
+temp_chrome_*/
+
+# External repositories
+street2orbit/
+
