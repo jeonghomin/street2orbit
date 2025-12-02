@@ -130,7 +130,7 @@ If you use this code in your research, please cite:
   title={From Street to Orbit: Training-Free Cross-View Retrieval via Location Semantics and LLM Guidance},
   author={Min, Jeongho and Kim, Dongyoung and Lee, Jaehyup},
   year={2025},
-  howpublished={\url{https://github.com/yourusername/selenium}}
+  }
 }
 ```
 
